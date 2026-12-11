@@ -4,38 +4,61 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Infos pratiques · La Rustine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="infos">
-    <p><a href="index.html">← Retour à l'accueil</a></p>
-    <h1>Infos pratiques</h1>
+  <header class="site-header">
+    <a class="brand" href="index.html">La Rustine</a>
+    <a class="header-link" href="index.html">← Retour à l'accueil</a>
+  </header>
 
-    <h2>Horaires de l'atelier</h2>
-    <ul>
-      <li>Mardi : 17 h – 20 h</li>
-      <li>Jeudi : 17 h – 20 h</li>
-      <li>Samedi : 10 h – 13 h et 14 h – 18 h</li>
-    
-      <li>Lundi, mercredi, vendredi et dimanche : fermé.</li>
-    </ul>
-    <p>Pas besoin de rendez-vous : venez avec votre vélo.</p>
+  <main class="page-content">
+    <section class="opening card" aria-labelledby="hours-title">
+      <h1 id="hours-title">Horaires de l'atelier</h1>
+      <dl class="hours">
+        <div class="hours-row">
+          <dt>Mardi</dt>
+          <dd>17 h – 20 h</dd>
+        </div>
+        <div class="hours-row">
+          <dt>Jeudi</dt>
+          <dd>17 h – 20 h</dd>
+        </div>
+        <div class="hours-row">
+          <dt>Samedi</dt>
+          <dd>10 h – 13 h et 14 h – 18 h</dd>
+        </div>
+      </dl>
+      <p class="closed">Fermé lundi, mercredi, vendredi et dimanche.</p>
+      <p class="no-appointment">Pas besoin de rendez-vous : viens avec ton vélo.</p>
+    </section>
 
-    <h2>Tarifs</h2>
-    <ul>
-      <li>Adhésion annuelle : 15 €</li>
-      <li>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €</li>
-      <li>Première visite : gratuite</li>
-      <li>Pièces d'occasion : prix libre</li>
-      <li>Pièces neuves : à prix coûtant</li>
-    </ul>
+    <div class="details">
+      <section class="card" aria-labelledby="prices-title">
+        <h2 id="prices-title">Tarifs</h2>
+        <p>Adhésion annuelle : 15 €.</p>
+        <p>Tarif réduit (étudiants, demandeurs d'emploi) : 8 €.</p>
+        <p>Première visite : gratuite, pour découvrir l'atelier.</p>
+        <p>Pièces d'occasion : prix libre.</p>
+        <p>Pièces neuves : à prix coûtant.</p>
+        <p>L'adhésion te donne accès à l'atelier toute l'année, à tous les horaires d'ouverture.</p>
+      </section>
 
-    <h2>Nous trouver</h2>
-    <p>12 rue du Moyeu, 44000 Nantes. Garage à vélos devant l'atelier.</p>
+      <section class="card location" aria-labelledby="location-title">
+        <h2 id="location-title">Nous trouver</h2>
+        <address>12 rue du Moyeu<br>44000 Nantes</address>
+        <p>Garage à vélos devant l'atelier.</p>
+      </section>
 
-    <h2>Nous contacter</h2>
-    <p>Mail : <a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
-    <p>Téléphone : <a href="tel:+33240000000">02 40 00 00 00</a></p>
+      <section class="card" aria-labelledby="contact-title">
+        <h2 id="contact-title">Nous contacter</h2>
+        <p>Mail : <a href="mailto:bonjour@larustine.example">bonjour@larustine.example</a></p>
+        <p>Téléphone : <a href="tel:+33240000000">02 40 00 00 00</a></p>
+      </section>
+    </div>
   </main>
 </body>
 </html>
