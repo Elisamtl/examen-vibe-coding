@@ -2,9 +2,9 @@
 
 > ⚠️ **Vérifiez l'adresse en haut de votre navigateur.** Si elle contient `MediaDesignLab-EDNA`, vous êtes dans le dépôt du lab (le modèle) : **ne modifiez rien ici**. Votre travail se fait dans `votre-pseudo/examen-vibe-coding`.
 
-[Elisa metal]
+Elisa metal
 
-**Mon site en ligne** : [https://ton-pseudo.github.io/examen-vibe-coding/]
+**Mon site en ligne** : https://elisamtl.github.io/examen-vibe-coding/
 
 ---
 
