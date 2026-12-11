@@ -17,7 +17,7 @@
 - Taille minimale du texte : 18 px pour le texte courant, jamais en dessous de 16 px
 
 ## Ton
-- Tutoiement ou vouvoiement : phrases courtes et rassurantes. On parle à Inès comme un bénévole qui l'accueille.
+- Tutoiement ou vouvoiement : tutoiement, phrases courtes et rassurantes. On parle à Inès comme un bénévole qui l'accueille.
 
 ## Ordre de la page d'accueil
 1. Accroche + horaires : « Ton vélo déraille ? Viens le réparer avec nous », puis les jours et heures d'ouverture, sans rendez-vous
